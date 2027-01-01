@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /portfolio/
+
+Sitemap: https://fedor-korzun.github.io/portfolio/sitemap.xml

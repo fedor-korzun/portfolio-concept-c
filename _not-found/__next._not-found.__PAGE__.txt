@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/portfolio/_next/static/chunks/40yvw_9ngs49n.js"
+3:I[22016,["$2"],""]
+7:I[39756,["$2"],"default"]
+8:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:I[27201,["$2"],"IconMark"]
+:HL["/portfolio/_next/static/chunks/2twdmd27s47nk.css","style"]
+5:X
+a:X
+a:C
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[null,null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$5"}}]]
+6:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@9","v":"$a","s":"$5"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/portfolio/_next/static/chunks/2twdmd27s47nk.css","precedence":"next"}],["$","script","script-0",{"src":"/portfolio/_next/static/chunks/40yvw_9ngs49n.js","async":true}]],["$","html",null,{"lang":"ru","className":"h-full antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem(\"portfolio-theme\");if(t===\"dark\"||t===\"light\"){document.documentElement.dataset.siteTheme=t;}}catch(e){}})();"}}]}],["$","body",null,{"children":["$","div",null,{"className":"RWSzZa_variable zCXPoa_variable","children":["$","div",null,{"data-site-root":"true","style":{"minHeight":"100svh","display":"flex","flexDirection":"column","alignItems":"flex-start","justifyContent":"space-between","padding":"var(--c-cell-pad)"},"children":[["$","span",null,{"className":"c-type-mono","children":"[404]"}],["$","div",null,{"style":{"display":"flex","flexDirection":"column","gap":"24px"},"children":[["$","h1",null,{"className":"c-type-heading","children":"Страница не найдена"}],["$","$L3",null,{"href":"/","className":"c-type-mono","style":{"textDecoration":"underline","textUnderlineOffset":"4px"},"children":"[На главную]"}]]}]]}]}]}]]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"404 — Страница не найдена"}],["$","link","1",{"rel":"icon","href":"/portfolio/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L14","2",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$5"}},"u":"$@16","b":"guAYL2fCRNvAp9I5iYu7C"}
+e:null
+5:300
+16:true
+5:C
+9:"$undefined"
+4:"$undefined"
+15:"$undefined"
+f:"$undefined"
